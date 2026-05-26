@@ -1,0 +1,1 @@
+export default function Denied(){return <main className='min-h-screen grid place-items-center p-6'><div className='max-w-md rounded-xl border bg-white p-6'><h1 className='text-xl font-semibold text-red-700'>Access denied</h1><p className='text-sm text-slate-600 mt-2'>Your email is not in ADMIN_EMAILS.</p></div></main>}
