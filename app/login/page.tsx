@@ -1,1 +1,0 @@
-export default function Login(){return <main className='min-h-screen grid place-items-center p-6'><div className='max-w-md rounded-xl border bg-white p-6'><h1 className='text-xl font-semibold'>Admin Login</h1><p className='text-sm text-slate-600 mt-2'>Authenticate via Supabase Auth in your host app, then return here.</p></div></main>}

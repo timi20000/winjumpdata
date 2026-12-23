@@ -1,2 +1,0 @@
-import { getSupabaseServerClient } from "@/lib/supabase/server";
-export async function getSubscriptions(limit=20){ const s=getSupabaseServerClient(); const {data,error}=await s.from("subscriptions").select("id,user_id,provider,entitlement,plan,status,trial_ends_at,current_period_end,created_at,updated_at").order("updated_at",{ascending:false}).limit(limit); if(error) throw error; return data??[]; }

@@ -1,2 +1,0 @@
-import { getSupabaseServerClient } from "@/lib/supabase/server";
-export async function getRecentSessions(limit=20){ const s=getSupabaseServerClient(); const {data,error}=await s.from("training_sessions").select("id,session_date,horse_id,session_type,discipline,intensity,rating,duration_minutes,main_success,main_difficulty,created_at").order("session_date",{ascending:false}).limit(limit); if(error) throw error; return data??[]; }
